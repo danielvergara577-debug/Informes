@@ -1,2 +1,2 @@
-﻿No.;PNR;Passenger name;eTicket Number;Airline;FOP;Amount;Agent;D/I;Commission %;Commission;Status;Time;__air;__sig;__fop;__tipo;__amb;__est;__total;__imp
-34;UVOCXK;HENTGES/BRENT;0013976717487;AA;CA;COP 2604900;AWS;I;;;;2026-10-02 03:24;-;;CA;OTRO;I;;0;0
+﻿DocumentNumber;RecordLocator;Ruta;__air;__sig;__fop;__tipo;__amb;__est;__total;__imp
+3976717487;UVOCXK;DFW-GPT;001;AA;CA;TKT;I;OK;2604900;259700
