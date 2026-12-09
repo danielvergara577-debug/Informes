@@ -1,4 +1,4 @@
-﻿DocumentNumber;RecordLocator;Ruta;__air;__sig;__fop;__tipo;__amb;__est;__total;__imp
-3976717557;UHCMXL;MDE;973;JA;CA;TKT;D;OK;53930;31730
-3976717556;UHCMXL;MDE;973;JA;CA;TKT;D;OK;66780;33780
-3976717555;UHCMXL;MDE;973;JA;CA;TKT;D;OK;66780;33780
+﻿DocumentNumber;RecordLocator;Ruta;__air;__sig;__fop;__tipo;__amb;__est;__total;__imp;__tc;__aprob
+3976717557;UHCMXL;MDE;973;JA;CA;TKT;D;OK;53930;31730;;
+3976717556;UHCMXL;MDE;973;JA;CA;TKT;D;OK;66780;33780;;
+3976717555;UHCMXL;MDE;973;JA;CA;TKT;D;OK;66780;33780;;

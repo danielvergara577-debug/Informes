@@ -1,3 +1,3 @@
-﻿DocumentNumber;RecordLocator;Ruta;__air;__sig;__fop;__tipo;__amb;__est;__total;__imp
-4856187520;CQG5LK;PEI-BOG-MDE;045;;CA;TKT;D;OK;621842;246842
-4856187519;CPU9FC;IAH-EWR;016;;CA;TKT;I;OK;961900;494700
+﻿DocumentNumber;RecordLocator;Ruta;__air;__sig;__fop;__tipo;__amb;__est;__total;__imp;__tc;__aprob
+4856187520;CQG5LK;PEI-BOG-MDE;045;;CA;TKT;D;OK;621842;246842;;
+4856187519;CPU9FC;IAH-EWR;016;;CA;TKT;I;OK;961900;494700;;

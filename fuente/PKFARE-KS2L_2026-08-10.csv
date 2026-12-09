@@ -1,3 +1,3 @@
-﻿DocumentNumber;RecordLocator;Ruta;__air;__sig;__fop;__tipo;__amb;__est;__total;__imp
-5230416794;HLQAOV;DFW-MSP;001;AA;CA;TKT;I;OK;2791900;408000
-5230416793;OTLMEA;DFW-MSP;001;AA;CA;TKT;I;OK;2791900;408000
+﻿DocumentNumber;RecordLocator;Ruta;__air;__sig;__fop;__tipo;__amb;__est;__total;__imp;__tc;__aprob
+5230416794;HLQAOV;DFW-MSP;001;AA;CA;TKT;I;OK;2791900;408000;;
+5230416793;OTLMEA;DFW-MSP;001;AA;CA;TKT;I;OK;2791900;408000;;

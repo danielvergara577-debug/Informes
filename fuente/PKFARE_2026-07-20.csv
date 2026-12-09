@@ -1,4 +1,4 @@
-﻿DocumentNumber;RecordLocator;Ruta;__air;__sig;__fop;__tipo;__amb;__est;__total;__imp
-4856187522;A65O5Y;BOG;045;;CA;TKT;D;OK;376369;117369
-4856187523;AAIWR3;BOG;045;;CA;TKT;D;OK;439039;127039
-4856187521;A3DF2G;BOG;045;;CA;TKT;D;OK;705200;61300
+﻿DocumentNumber;RecordLocator;Ruta;__air;__sig;__fop;__tipo;__amb;__est;__total;__imp;__tc;__aprob
+4856187522;A65O5Y;BOG;045;;CA;TKT;D;OK;376369;117369;;
+4856187523;AAIWR3;BOG;045;;CA;TKT;D;OK;439039;127039;;
+4856187521;A3DF2G;BOG;045;;CA;TKT;D;OK;705200;61300;;

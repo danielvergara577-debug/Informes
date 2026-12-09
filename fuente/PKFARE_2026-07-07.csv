@@ -1,3 +1,3 @@
-﻿DocumentNumber;RecordLocator;Ruta;__air;__sig;__fop;__tipo;__amb;__est;__total;__imp
-4856187485;CLU7HO;MDE;045;;CA;TKT;D;OK;307039;106039
-4856187484;CHB9Q6;PEI;045;;CA;TKT;D;OK;377849;117349
+﻿DocumentNumber;RecordLocator;Ruta;__air;__sig;__fop;__tipo;__amb;__est;__total;__imp;__tc;__aprob
+4856187485;CLU7HO;MDE;045;;CA;TKT;D;OK;307039;106039;;
+4856187484;CHB9Q6;PEI;045;;CA;TKT;D;OK;377849;117349;;
